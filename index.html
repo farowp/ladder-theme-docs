@@ -47,7 +47,7 @@
   <div class="wrap">
     <p class="kicker">Theme documentation</p>
     <h1>Ladder</h1>
-    <p class="sub">A Shopify theme for catalogues bought in quantities · v0.28.4</p>
+    <p class="sub">A Shopify theme for catalogues bought in quantities · v0.29.9</p>
   </div>
 </header>
 <main>
@@ -200,12 +200,21 @@ per break per variant instead of stacking automatic discounts.</p>
 <p>Seven interface languages: English, Spanish, French, Italian, German, Portuguese and Dutch. Add them in
 <strong>Settings → Languages</strong>. Right-to-left languages (Arabic, Hebrew, Persian, Urdu) switch the layout direction
 automatically.</p>
+<p><strong>The selector only appears when the language is actually in use.</strong> Adding it is not enough: in
+<strong>Settings → Languages</strong> the language has to read <em>Published</em> <strong>and</strong> be assigned to a domain. If either is missing,
+Shopify tells the theme there is a single language and the selector is not drawn at all — nothing is broken and
+nothing shows an error. The same rule applies to the country selector: it needs more than one country in a market.</p>
+<p>Translating the language itself is a separate step. The theme translates its own interface from the <code>locales</code>
+folder; your products, collections and pages are translated in Shopify with <strong>Translate &amp; Adapt</strong> or your own
+translations.</p>
 <h2 id="8-accessibility">8. Accessibility</h2>
 <p>Skip link to the content, visible focus, labelled forms, keyboard-operable carousel and menus, and a slideshow that
 respects <code>prefers-reduced-motion</code>.</p>
+<p>Small uppercase labels use a grey that meets WCAG AA against the page background on all four presets: they are
+checked with a contrast of at least 4.5:1, not by eye.</p>
 <h2 id="9-frequently-asked-questions">9. Frequently asked questions</h2>
 <p><strong>Do I need an app?</strong>
-No. Filters, search, quick view, cart drawer, quick order and languages are part of the theme.</p>
+No. Filters, search, quick view, the cart page, quick order and languages are part of the theme.</p>
 <p><strong>Why does the cart show a different price than the product page?</strong>
 Because the discount is applied by Shopify at the cart and the break table is informational. Check that the
 automatic discount and the metafield use the same numbers.</p>
@@ -217,9 +226,22 @@ Theme settings → Colors. All sections read the same variables.</p>
 Edit the product metafield or change the three default breaks in the product section settings.</p>
 <h2 id="10-support">10. Support</h2>
 <p>Email: hola@farowp.com
+Support page: https://farowp.com/en/shopify/ladder/soporte
 Documentation: https://farowp.github.io/ladder-theme-docs/</p>
 <p>Include your store URL, the theme version (Theme settings → Theme info) and a screenshot when something looks
-wrong.</p>
+wrong. We answer within two working days.</p>
+<h2 id="11-whats-new">11. What's new</h2>
+<p><strong>0.29.9</strong>
+- The theme package now declares its folders explicitly. This changes nothing in the theme itself: it is the same
+  storefront, packaged in a way the review process accepts.</p>
+<p><strong>0.29.6</strong>
+- Accessibility: small uppercase labels now use an accessible grey, and the carousel and the review stars are
+  labelled correctly. Ladder reports 94 in accessibility on Lighthouse, desktop and mobile.</p>
+<p><strong>0.29.4</strong>
+- Unit price on the product page and in the cart, for stores that sell by weight or by length.
+- Subscription plans (<code>selling_plan</code>) are supported on the product form.
+- Taxes-included note on the product page and in the cart, when the store shows prices with tax.
+- Selling plan name and unit price shown per line in the cart.</p>
 </main>
 <footer>
   <div class="wrap">
